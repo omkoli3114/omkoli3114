@@ -1,64 +1,73 @@
-# Hi there, I'm Om Vinayak Koli 👋
+<div align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=200&section=header&text=Hi%20there!%20I'm%20Om%20Vinayak%20Koli%20%F0%9F%91%8B&fontSize=40&fontAlignY=35&animation=twinkling" />
 
-**Master of Technology (Quantum Computing) @ Defence Institute of Advanced Technology, DRDO**
+  ### Master of Technology (Quantum Computing) @ DIAT, DRDO ⚛️
+  
+  *Two-time NASA Space Apps Global Nominee 🚀 | GATE DA Qualified 🎯 | Silver-Level Contributor @ WorldQuant BRAIN 🧠*
 
-Two-time NASA Space Apps Global Nominee, GATE DA Qualified, and Silver-Level Contributor at WorldQuant BRAIN. I have a strong command of Python, SQL, and MATLAB, with skills in Statistics and Machine Learning, and hands-on experience in AWS Bedrock and Apache Kafka.
+  [<img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" />](https://linkedin.com/in/om-koli)
+  [<img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" />](mailto:mail.omkoli@gmail.com)
+  [<img src="https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white" />](https://github.com/omkoli3114)
+</div>
 
 ---
 
-### 🎓 Education
+### 👨‍💻 About Me
 
-- **M.Tech. in Quantum Computing** | Defence Institute of Advanced Technology, Pune *(2025 - Present)* | CGPA: 8.15
-- **B.Tech. in AI and Data Science** | AISSMS Institute Of Information Technology *(2020 - 2024)* | CGPA: 7.646
-- **Intermediate** | GGSPS and Junior College *(2020)* | 74.3%
+I am a passionate researcher and developer currently pursuing my **M.Tech in Quantum Computing** at the Defence Institute of Advanced Technology (DRDO). With a solid foundation in **AI and Data Science**, I love tackling complex problems at the intersection of machine learning, signal processing, and quantum mechanics.
+
+- 🔭 I’m currently working on building advanced **AI models** and diving deep into **Quantum Computing**.
+- 💡 Previous experience includes ML Research at **ISRO** and building agentic workflows using **FastAPI & Kafka**.
+- 💬 Ask me about **Machine Learning, Signal Processing, and Space Tech!**
+- ⚡ Fun fact: I'm an International Silver Medalist in Karate 🥋 and love teaching physics 🧲.
+
+---
+
+### 🛠️ Tech Stack & Tools
+
+<p align="center">
+  <a href="https://skillicons.dev">
+    <img src="https://skillicons.dev/icons?i=py,html,css,js,react,fastapi,mysql,docker,aws,linux,matlab,github&perline=6" />
+  </a>
+</p>
+
+- **Libraries & Frameworks:** Numpy, Pandas, Scikit-learn, TensorFlow, Matplotlib, ObsPy, Hugging Face
+- **Concepts:** Quantum Mechanics, Statistical Modeling, Satellite Navigation (Kalman Filters)
+
+---
+
+### 🚀 Featured Projects
+
+<table bordercolor="#66b2b2">
+  <tr>
+    <td width="50%" valign="top">
+      <h3 align="center">🤖 Agentic AI Loan Chatbot</h3>
+      <p align="center"><i>EY Techathon 6.0</i></p>
+      <p>Engineered a Kafka/Flink pipeline handling 10k+ daily events with sub-second latency. Automated 85% of verification via Gemini agents, cutting approval time by 60%.</p>
+      <p><b>Tech:</b> FastAPI, Gemini API, Kafka, Flink, React</p>
+    </td>
+    <td width="50%" valign="top">
+      <h3 align="center">🪐 Seismic Event Detection</h3>
+      <p align="center"><i>NASA Space Apps Challenge 2024 (Global Nominee)</i></p>
+      <p>Custom detection pipeline using ObsPy and STA/LTA triggering. Developed an interactive Streamlit dashboard for real-time waveform visualization across solar systems.</p>
+       <p><b>Tech:</b> Python, ObsPy, Signal Processing, Streamlit</p>
+    </td>
+  </tr>
+</table>
 
 ---
 
 ### 💼 Experience
 
-- **Physics Teacher (JEE/CET)** @ *S.A.F.E (Samarth Academy) - Savda* | Aug 2024 - April 2025
-  - Taught 2-hour part-time lectures, significantly improving presentation and public speaking skills alongside constant technical growth.
-  - *Skills*: Public Speaking, Teaching, Linear Algebra, Calculus, Physics.
-
-- **Research Intern (ML)** @ *SAC - Indian Space Research Organization (ISRO)* | July 2023 - Dec 2023
-  - Implemented the Moving Window Average technique in MATLAB, achieving a 15% reduction in pseudorange measurement errors.
-  - Established a mathematical model for an optimized Kalman filter, achieving an expected accuracy improvement of 15%-30%.
-  - *Technologies*: MATLAB, Python, Kalman Filter, Satellite Navigation, MLE, Fuzzy Logic, Mathematics.
+- **Physics Teacher (JEE/CET)** @ *S.A.F.E (Samarth Academy)* 👨‍🏫 `(Aug 2024 - Apr 2025)`
+- **Research Intern (ML)** @ *Indian Space Research Organization (ISRO)* 🛰️ `(Jul 2023 - Dec 2023)`
+  - *Optimized Kalman filter models reducing measurement errors by 15% using MATLAB.*
 
 ---
 
-### 🚀 Projects
+### 📈 GitHub Stats
 
-- **Agentic AI Personal Loan Sales Chatbot (NBFC Workflow Automation)** | *EY Techathon 6.0* *(Nov 2025 - Dec 2025)*
-  - Engineered Kafka/Flink pipeline handling 10k+ daily events with sub-second latency.
-  - Automated 85% of verification via Gemini agents, cutting approval time by 60%.
-  - *Technologies*: FastAPI, Python, Gemini API, Agentic AI, Kafka, Flink, ReportLab, React.
-
-- **Seismic Event Detection on planets across solar systems** | *NASA Space Apps Challenge 2024 (Global Nominee)* *(Oct 2024)*
-  - Engineered a custom detection pipeline using ObsPy and STA/LTA triggering, applying high-pass filters and Least Squares fitting to precisely isolate extraterrestrial seismic events from background noise.
-  - Developed an interactive Streamlit dashboard for real-time waveform visualization and spectral analysis, streamlining the interpretation of planetary geological data.
-  - *Technologies*: Python, ObsPy, NumPy, Pandas, Matplotlib, Streamlit, Signal Processing (STA/LTA, FFT), Statistical Modeling.
-
----
-
-### 🛠️ Technical Skills
-
-- **Programming:** Python, HTML, CSS, JavaScript, SQL
-- **Tools & OS:** MATLAB, AWS (Bedrock), Docker, Hugging Face, Git, Jupyter, LaTeX, Linux
-- **Libraries:** Numpy, Pandas, Scikit-learn, TensorFlow, Matplotlib, MySQL
-- **Web/DevOps:** ReactJS, FastAPI
-
----
-
-### 🏆 Achievements & Participations
-
-- **Regional Winner**: NASA Space Apps Challenge (Oct 2023)
-- **Mentor**: Desh Ke Mentor Program (2021 - 2022)
-- **International Runner Up**: Silver at International Karate Championship (2017 - 2018)
-
----
-
-### 📫 Connect with me
-
-- **LinkedIn:** [om-koli](https://linkedin.com/in/om-koli)
-- **Email:** [mail.omkoli@gmail.com](mailto:mail.omkoli@gmail.com) / [om.msqt25@diat.ac.in](mailto:om.msqt25@diat.ac.in)
+<div align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=omkoli3114&show_icons=true&theme=radium&hide_border=true&bg_color=0D1117" alt="Om's GitHub Stats" />
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=omkoli3114&theme=radium&hide_border=true&background=0D1117" alt="Om's GitHub Streak" />
+</div>
