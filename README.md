@@ -64,10 +64,3 @@ I am a passionate researcher and developer currently pursuing my **M.Tech in Qua
   - *Optimized Kalman filter models reducing measurement errors by 15% using MATLAB.*
 
 ---
-
-### 📈 GitHub Stats
-
-<div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=omkoli3114&show_icons=true&theme=radium&hide_border=true&bg_color=0D1117" alt="Om's GitHub Stats" />
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=omkoli3114&theme=radium&hide_border=true&background=0D1117" alt="Om's GitHub Streak" />
-</div>
