@@ -12,6 +12,7 @@
 
 ---
 
+
 ### 👨‍💻 About Me
 
 I am a passionate researcher and developer currently pursuing my **M.Tech in Quantum Computing** at the Defence Institute of Advanced Technology (DRDO). With a solid foundation in **AI and Data Science**, I love tackling complex problems at the intersection of machine learning, signal processing, and quantum mechanics.
