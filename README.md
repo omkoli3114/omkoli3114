@@ -2,19 +2,13 @@
   <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=200&section=header&text=Hi%20there!%20I'm%20Om%20Vinayak%20Koli%20%F0%9F%91%8B&fontSize=40&fontAlignY=35&animation=twinkling" />
 </div>
 
-```console
-$ air audit --profile omkoli3114 --mode late_interaction_single_model
-
-H0: Om = average developer
-H1: Om != average developer
-
-running Dense . Brute Force . KMeans . HNSW ..
-[██████████████████████████████████████] n = 10,000 contributions
-
-> reject H0   latency < 58ms   recall@10 0.965
-verdict: statistically significant ✓
-$ █
-```
+<a href="https://github.com/omkoli3114/evaltrust">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=14&pause=1000&color=2ecc71&background=0D1117&center=false&vCenter=false&width=800&height=280&multiline=true&lines=%24%20air%20audit%20--profile%20omkoli3114%20--mode%20late_interaction_single_model;%20;H0%3A%20Om%20%3D%20average%20developer;H1%3A%20Om%20!%3D%20average%20developer;%20;running%20Dense%20.%20Brute%20Force%20.%20KMeans%20.%20HNSW%20..;%5B%E2%96%88%E2%96%88%E2%96%88%E2%96%88%E2%96%88%E2%96%88%E2%96%88%E2%96%88%E2%96%88%E2%96%88%E2%96%88%E2%96%88%E2%96%88%E2%96%88%E2%96%88%E2%96%88%E2%96%88%E2%96%88%E2%96%88%E2%96%88%E2%96%88%E2%96%88%E2%96%88%E2%96%88%E2%96%88%E2%96%88%E2%96%88%E2%96%88%E2%96%88%E2%96%88%E2%96%88%E2%96%88%E2%96%88%E2%96%88%E2%96%88%E2%96%88%E2%96%88%E2%96%88%5D%20n%20%3D%2010%2C000%20contributions;%20;%3E%20reject%20H0%20%20%20latency%20%3C%2058ms%20%20%20recall%4010%200.965;verdict%3A%20statistically%20significant%20%E2%9C%93;%24%20%E2%96%88" />
+    <source media="(prefers-color-scheme: light)" srcset="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=14&pause=1000&color=2ecc71&background=F6F8FA&center=false&vCenter=false&width=800&height=280&multiline=true&lines=%24%20air%20audit%20--profile%20omkoli3114%20--mode%20late_interaction_single_model;%20;H0%3A%20Om%20%3D%20average%20developer;H1%3A%20Om%20!%3D%20average%20developer;%20;running%20Dense%20.%20Brute%20Force%20.%20KMeans%20.%20HNSW%20..;%5B%E2%96%88%E2%96%88%E2%96%88%E2%96%88%E2%96%88%E2%96%88%E2%96%88%E2%96%88%E2%96%88%E2%96%88%E2%96%88%E2%96%88%E2%96%88%E2%96%88%E2%96%88%E2%96%88%E2%96%88%E2%96%88%E2%96%88%E2%96%88%E2%96%88%E2%96%88%E2%96%88%E2%96%88%E2%96%88%E2%96%88%E2%96%88%E2%96%88%E2%96%88%E2%96%88%E2%96%88%E2%96%88%E2%96%88%E2%96%88%E2%96%88%E2%96%88%E2%96%88%E2%96%88%5D%20n%20%3D%2010%2C000%20contributions;%20;%3E%20reject%20H0%20%20%20latency%20%3C%2058ms%20%20%20recall%4010%200.965;verdict%3A%20statistically%20significant%20%E2%9C%93;%24%20%E2%96%88" />
+    <img alt="CLI Animation" src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=14&pause=1000&color=2ecc71&background=0D1117&center=false&vCenter=false&width=800&height=280&multiline=true&lines=%24%20air%20audit%20--profile%20omkoli3114%20--mode%20late_interaction_single_model;%20;H0%3A%20Om%20%3D%20average%20developer;H1%3A%20Om%20!%3D%20average%20developer;%20;running%20Dense%20.%20Brute%20Force%20.%20KMeans%20.%20HNSW%20..;%5B%E2%96%88%E2%96%88%E2%96%88%E2%96%88%E2%96%88%E2%96%88%E2%96%88%E2%96%88%E2%96%88%E2%96%88%E2%96%88%E2%96%88%E2%96%88%E2%96%88%E2%96%88%E2%96%88%E2%96%88%E2%96%88%E2%96%88%E2%96%88%E2%96%88%E2%96%88%E2%96%88%E2%96%88%E2%96%88%E2%96%88%E2%96%88%E2%96%88%E2%96%88%E2%96%88%E2%96%88%E2%96%88%E2%96%88%E2%96%88%E2%96%88%E2%96%88%E2%96%88%E2%96%88%5D%20n%20%3D%2010%2C000%20contributions;%20;%3E%20reject%20H0%20%20%20latency%20%3C%2058ms%20%20%20recall%4010%200.965;verdict%3A%20statistically%20significant%20%E2%9C%93;%24%20%E2%96%88" />
+  </picture>
+</a>
 
 <div align="center">
   <h3>Master of Technology (Quantum Computing) @ DIAT, DRDO ⚛️</h3>
@@ -44,18 +38,13 @@ I am a passionate researcher and developer currently pursuing my **M.Tech in Qua
 
 **AIR (Advanced Information Retrieval)** is my latest project: a hybrid dense and late-interaction vector search library designed for exactness, stability, and speed. It provides a unified SDK to rapidly index documents and execute semantic searches using state-of-the-art embedding models (like BAAI/bge-small and ColBERTv2) alongside scalable vector routers like HNSW.
 
-```console
-$ air init --storage ./my_index
-
-$ air index ./my_documents --storage ./my_index --mode dense_fast
-
-$ air search "quantum computing" --storage ./my_index --top_k 5
-> [0.965] "Om is pursuing M.Tech in Quantum Computing at DIAT..."
-> [0.932] "Experience with AI, Data Science, and Machine Learning..."
-
-$ air stats --storage ./my_index
-[██████████████████████████████████████] Indexing Complete
-```
+<a href="https://github.com/omkoli3114">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=14&pause=1000&color=2ecc71&background=0D1117&center=false&vCenter=false&width=800&height=280&multiline=true&lines=%24%20air%20init%20--storage%20.%2Fmy_index;%20;%24%20air%20index%20.%2Fmy_documents%20--storage%20.%2Fmy_index%20--mode%20dense_fast;%20;%24%20air%20search%20%22quantum%20computing%22%20--storage%20.%2Fmy_index%20--top_k%205;%3E%20%5B0.965%5D%20%22Om%20is%20pursuing%20M.Tech%20in%20Quantum%20Computing%20at%20DIAT...%22;%3E%20%5B0.932%5D%20%22Experience%20with%20AI%2C%20Data%20Science%2C%20and%20Machine%20Learning...%22;%20;%24%20air%20stats%20--storage%20.%2Fmy_index;%5B%E2%96%88%E2%96%88%E2%96%88%E2%96%88%E2%96%88%E2%96%88%E2%96%88%E2%96%88%E2%96%88%E2%96%88%E2%96%88%E2%96%88%E2%96%88%E2%96%88%E2%96%88%E2%96%88%E2%96%88%E2%96%88%E2%96%88%E2%96%88%E2%96%88%E2%96%88%E2%96%88%E2%96%88%E2%96%88%E2%96%88%E2%96%88%E2%96%88%E2%96%88%E2%96%88%E2%96%88%E2%96%88%E2%96%88%E2%96%88%E2%96%88%E2%96%88%E2%96%88%E2%96%88%5D%20Indexing%20Complete" />
+    <source media="(prefers-color-scheme: light)" srcset="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=14&pause=1000&color=2ecc71&background=F6F8FA&center=false&vCenter=false&width=800&height=280&multiline=true&lines=%24%20air%20init%20--storage%20.%2Fmy_index;%20;%24%20air%20index%20.%2Fmy_documents%20--storage%20.%2Fmy_index%20--mode%20dense_fast;%20;%24%20air%20search%20%22quantum%20computing%22%20--storage%20.%2Fmy_index%20--top_k%205;%3E%20%5B0.965%5D%20%22Om%20is%20pursuing%20M.Tech%20in%20Quantum%20Computing%20at%20DIAT...%22;%3E%20%5B0.932%5D%20%22Experience%20with%20AI%2C%20Data%20Science%2C%20and%20Machine%20Learning...%22;%20;%24%20air%20stats%20--storage%20.%2Fmy_index;%5B%E2%96%88%E2%96%88%E2%96%88%E2%96%88%E2%96%88%E2%96%88%E2%96%88%E2%96%88%E2%96%88%E2%96%88%E2%96%88%E2%96%88%E2%96%88%E2%96%88%E2%96%88%E2%96%88%E2%96%88%E2%96%88%E2%96%88%E2%96%88%E2%96%88%E2%96%88%E2%96%88%E2%96%88%E2%96%88%E2%96%88%E2%96%88%E2%96%88%E2%96%88%E2%96%88%E2%96%88%E2%96%88%E2%96%88%E2%96%88%E2%96%88%E2%96%88%E2%96%88%E2%96%88%5D%20Indexing%20Complete" />
+    <img alt="CLI Animation 2" src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=14&pause=1000&color=2ecc71&background=0D1117&center=false&vCenter=false&width=800&height=280&multiline=true&lines=%24%20air%20init%20--storage%20.%2Fmy_index;%20;%24%20air%20index%20.%2Fmy_documents%20--storage%20.%2Fmy_index%20--mode%20dense_fast;%20;%24%20air%20search%20%22quantum%20computing%22%20--storage%20.%2Fmy_index%20--top_k%205;%3E%20%5B0.965%5D%20%22Om%20is%20pursuing%20M.Tech%20in%20Quantum%20Computing%20at%20DIAT...%22;%3E%20%5B0.932%5D%20%22Experience%20with%20AI%2C%20Data%20Science%2C%20and%20Machine%20Learning...%22;%20;%24%20air%20stats%20--storage%20.%2Fmy_index;%5B%E2%96%88%E2%96%88%E2%96%88%E2%96%88%E2%96%88%E2%96%88%E2%96%88%E2%96%88%E2%96%88%E2%96%88%E2%96%88%E2%96%88%E2%96%88%E2%96%88%E2%96%88%E2%96%88%E2%96%88%E2%96%88%E2%96%88%E2%96%88%E2%96%88%E2%96%88%E2%96%88%E2%96%88%E2%96%88%E2%96%88%E2%96%88%E2%96%88%E2%96%88%E2%96%88%E2%96%88%E2%96%88%E2%96%88%E2%96%88%E2%96%88%E2%96%88%E2%96%88%E2%96%88%5D%20Indexing%20Complete" />
+  </picture>
+</a>
 
 ---
 
