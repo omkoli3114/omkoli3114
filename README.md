@@ -85,6 +85,7 @@ I am a passionate researcher and developer currently pursuing my **M.Tech in Qua
     </td>
   </tr>
 </table>
+<br>
 
 ---
 
